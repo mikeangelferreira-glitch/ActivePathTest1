@@ -3,7 +3,7 @@
   "version": "4.0.0",
   "private": true,
   "type": "module",
-  "description": "ActivePath — plano de treino adaptativo (PWA + Capacitor)",
+  "description": "ActivePath \u2014 plano de treino adaptativo (PWA + Capacitor)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -17,19 +17,25 @@
     "anim:preview": "node scripts/render-anims.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.45.0"
+    "@supabase/supabase-js": "^2.120.1",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@revenuecat/purchases-capacitor": "^15.3.1",
+    "@capgo/capacitor-health": "^9.0.1"
   },
   "devDependencies": {
-    "@capacitor/android": "^6.1.0",
-    "@capacitor/cli": "^6.1.0",
-    "@capacitor/core": "^6.1.0",
-    "@capacitor/ios": "^6.1.0",
-    "@capacitor/local-notifications": "^6.1.0",
-    "@electric-sql/pglite": "^0.2.0",
-    "sharp": "^0.33.0",
-    "vite": "^5.4.0",
-    "vite-plugin-pwa": "^0.20.0",
-    "vitest": "^2.1.0",
-    "jsdom": "^25.0.0"
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "sharp": "^0.34.0",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "jsdom": "^27.0.0",
+    "puppeteer-core": "^24.0.0"
   }
 }
