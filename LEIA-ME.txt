@@ -10,3 +10,6 @@ Novidades da v3:
 - Compatível com os dados guardados pela versão anterior (chave local 'ruiFit').
 
 Ficheiros: index.html, sw.js, manifest.webmanifest e ícones v9.
+
+Publicação: GitHub Pages em main /(root).
+Antes de substituir uma versão com dados reais, exportar Perfil > Cópia JSON.
