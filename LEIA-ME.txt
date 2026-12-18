@@ -1,7 +1,15 @@
-ACTIVEPATH FINAL - TESTE SEMANAL
+ActivePath v3 — Your path. Your pace. Your progress.
 
-Carregar TODOS os ficheiros deste pacote diretamente na raiz de um repositório GitHub público. Ativar Pages em main /(root).
+App web (PWA) de treino guiado, com funcionamento offline.
 
-Esta versão mantém todas as funcionalidades da versão piloto e acrescenta fotografia de perfil, logótipo limpo e legendas revistas por exercício.
+Novidades da v3:
+- Animações vetoriais originais para todos os exercícios, aquecimento, Tabata e alongamentos.
+- Modo treino guiado: aquecimento, registo de séries com última carga e sugestão de progressão, pausas com anel e voz, Tabata, retorno à calma e resumo com recordes.
+- Novo design com modo escuro, calendário semanal e dias de treino ajustáveis.
+- Evolução: progressão por exercício, recordes, peso corporal e comparação semanal.
+- Compatível com os dados guardados pela versão anterior (chave local 'ruiFit').
 
+Ficheiros: index.html, sw.js, manifest.webmanifest e ícones v9.
+
+Publicação: GitHub Pages em main /(root).
 Antes de substituir uma versão com dados reais, exportar Perfil > Cópia JSON.
