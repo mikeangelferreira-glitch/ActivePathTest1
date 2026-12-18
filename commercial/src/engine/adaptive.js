@@ -93,7 +93,8 @@ export function readinessSignals(state, now = new Date()) {
   const recent = ss.slice(0, 3);
   const rpes = recent.map(s => +s.rpe).filter(Boolean);
   const avgRpe = rpes.length ? rpes.reduce((a, b) => a + b, 0) / rpes.length : null;
-  let missed = 0, total = 0;
+  let missed = 0, total = 0, judged = 0;
+  ss.slice(0, 2).forEach(s => s.prescribed && judged++);
   ss.slice(0, 2).forEach(s => Object.entries(s.prescribed || {}).forEach(([k, p]) => {
     const done = (s.sets?.[k] || []).filter(x => x.done);
     total += p.sets || 0;
@@ -102,7 +103,7 @@ export function readinessSignals(state, now = new Date()) {
   const missedRatio = total ? missed / total : 0;
   const daysSince = ss[0] ? (now - new Date(ss[0].d)) / DAY : null;
   return {avgRpe, missedRatio, daysSince,
-    fatigued:(avgRpe != null && rpes.length >= 2 && avgRpe >= 9) || (total >= 6 && missedRatio >= 0.4),
+    fatigued:(avgRpe != null && rpes.length >= 2 && avgRpe >= 9) || (judged >= 2 && total >= 6 && missedRatio >= 0.4),
     fresh:avgRpe != null && rpes.length >= 2 && avgRpe <= 6 && missedRatio === 0};
 }
 

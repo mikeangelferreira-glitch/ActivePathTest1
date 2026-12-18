@@ -1,0 +1,23 @@
+name: ActivePath comercial — testes e build
+on:
+  push:
+    branches: [commercial]
+    paths: ['commercial/**', '.github/workflows/commercial-ci.yml']
+  pull_request:
+    paths: ['commercial/**']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: commercial}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm, cache-dependency-path: commercial/package-lock.json}
+      - run: npm ci
+      - run: npm test
+      - run: npm run db:test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with: {name: activepath-web, path: commercial/dist, retention-days: 7}

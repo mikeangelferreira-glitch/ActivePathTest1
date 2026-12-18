@@ -2,6 +2,7 @@
   "name": "activepath",
   "version": "4.0.0",
   "private": true,
+  "engines": {"node": ">=22"},
   "type": "module",
   "description": "ActivePath \u2014 plano de treino adaptativo (PWA + Capacitor)",
   "scripts": {

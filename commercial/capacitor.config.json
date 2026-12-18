@@ -1,0 +1,11 @@
+{
+  "appId": "app.activepath.mobile",
+  "appName": "ActivePath",
+  "webDir": "dist",
+  "backgroundColor": "#12344d",
+  "ios": {"contentInset": "never", "scheme": "ActivePath"},
+  "android": {"allowMixedContent": false},
+  "plugins": {
+    "LocalNotifications": {"smallIcon": "ic_stat_activepath", "iconColor": "#159a6d"}
+  }
+}

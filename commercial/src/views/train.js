@@ -348,7 +348,7 @@ async function finishSummary() {
   const now = computeAchievements(state).filter(a => a.unlocked && !achBefore?.has(a.id));
   pendingId = null; W = {stage:null}; wakeOff(); resetHomePick(); scheduleSync();
   go('home');
-  toast(now.length ? t('ach.unlocked', {n:t('ach.' + now[0].id)}) : t('sum.saved'));
+  toast(now.length ? t('ach.unlocked', {n:t('ach.' + now[0].id + '.n')}) : t('sum.saved'));
 }
 
 /* cartão de partilha (sem dados pessoais além do que o utilizador escolhe partilhar) */
